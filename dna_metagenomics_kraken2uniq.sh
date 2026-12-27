@@ -93,7 +93,7 @@ PHASE="${4:-all}"
 # ===========================
 THREADS="${THREADS:-56}"
 
-KRAKEN2_PATH="${KRAKEN2_PATH:-$HOME/software/kraken2-2.1.6/kraken2v2.1.6/k2}"
+KRAKEN2_PATH="${KRAKEN2_PATH:-<path to kraken2 k2 wrapper>}"
 USE_DAEMON="${USE_DAEMON:-1}"
 KRAKEN_CONFIDENCE="${KRAKEN_CONFIDENCE:-0.2}"
 MIN_HIT_GROUPS="${MIN_HIT_GROUPS:-3}"
