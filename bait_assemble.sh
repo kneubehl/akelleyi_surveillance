@@ -40,7 +40,7 @@ Environment overrides:
                              MAPQ to zero and filtering discards real signal.
 
   ASSEMBLE=1                 0 = map and extract reads only, no assembly
-  SPADES_PATH=$HOME/software/SPAdes-4.2.0-Linux/bin/spades.py
+  SPADES_PATH=<path to spades here if not in path already>
   SPADES_MODE=               empty (default) = plain SPAdes: the general
                              multi-cell pipeline, conservative graph
                              simplification, BayesHammer error correction on.
@@ -74,7 +74,7 @@ MIN_ALN_ID="${MIN_ALN_ID:-0}"
 MIN_MAPQ="${MIN_MAPQ:-0}"
 
 ASSEMBLE="${ASSEMBLE:-1}"
-SPADES_PATH="${SPADES_PATH:-$HOME/software/SPAdes-4.2.0-Linux/bin/spades.py}"
+SPADES_PATH="${SPADES_PATH:-<path to spades>}"
 SPADES_MODE="${SPADES_MODE:-}"
 SPADES_MEM="${SPADES_MEM:-250}"
 MIN_CONTIG_LEN="${MIN_CONTIG_LEN:-300}"

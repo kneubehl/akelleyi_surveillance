@@ -3,17 +3,6 @@
 # savont_12S_pipeline.sh
 # Batch 12S 6F/9R ONT amplicon pipeline.
 #
-# Step 0 (optional): rename input subdirectories from barcode## -> barcode##_SampleName
-#                    using a two-column map file, so all downstream sample labels
-#                    carry both the barcode and the sample name.
-#
-# Per sample:  porechop  ->  cutadapt (primer-anchored, RC-aware, discard-untrimmed)
-#              ->  savont asv
-#
-# Collects:
-#   - QC table: porechop start/end-trim + middle-split counts, cutadapt minimal report
-#   - merged master tables (all samples concatenated, one sample column)
-#
 # Usage:
 #   ./savont_12S_pipeline.sh -i INPUT_DIR -o OUTPUT_DIR [-m MAP] [-c B,S] [-n] \
 #                         [-t THREADS] [-s SAVONT_ENV | -S SAVONT_BIN]
